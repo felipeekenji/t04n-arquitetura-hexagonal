@@ -1,10 +1,10 @@
 package com.fag.lucasmartins.arquitetura_software.core.domain.bo;
 
-import com.fag.lucasmartins.arquitetura_software.core.domain.exceptions.DomainException;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
+
+import com.fag.lucasmartins.arquitetura_software.core.domain.exceptions.DomainException;
 
 public class PedidoBO {
 
